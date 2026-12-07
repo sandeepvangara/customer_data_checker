@@ -315,7 +315,7 @@ The project demonstrates how simple programming techniques can be applied to sol
 
 MCA Post Graduate | Python Developer | Technology Enthusiast
 
-GitHub: [@Hackerpoorna](https://github.com/sandeepvangara)
+GitHub: [@Sandeep Vanagara](https://github.com/sandeepvangara)
 
 ---
 
