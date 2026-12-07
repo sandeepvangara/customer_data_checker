@@ -311,11 +311,11 @@ The project demonstrates how simple programming techniques can be applied to sol
 
 ## Author
 
-**Poornachandra Vatambedu**
+**Sandeep Vangara**
 
-Cybersecurity Graduate | Python Developer | Technology Enthusiast
+MCA Post Graduate | Python Developer | Technology Enthusiast
 
-GitHub: [@Hackerpoorna](https://github.com/Hackerpoorna)
+GitHub: [@Hackerpoorna](https://github.com/sandeepvangara)
 
 ---
 
